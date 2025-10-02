@@ -290,80 +290,22 @@ lib/
 #### 📝 API 파일 예시
 
 ```ts
-// lib/api/challenges.ts
+/** 대시보드 API 요청 */
+export async function fetchDashboardData() {
+  const accessToken = localStorage.getItem('accessToken');
+  const res = await fetch('https://server.bookmark.soop.run/dashboard', {
+    method: 'GET',
+    headers: {
+      Authorization: `Bearer ${accessToken}`,
+      'Content-Type': 'application/json',
+    },
+  });
 
-import { createClient } from '@/lib/supabase/client';
-
-/**
- * 챌린지 목록 조회
- * @param category - 카테고리 필터 (옵션)
- * @returns 챌린지 목록
- */
-export async function fetchChallengeList(category?: string) {
-  const supabase = createClient();
-  
-  let query = supabase
-    .from('challenges')
-    .select('*')
-    .eq('is_public', true)
-    .order('created_at', { ascending: false });
-
-  if (category) {
-    query = query.eq('category', category);
+  if (!res.ok) {
+    throw new Error(`대시보드 데이터 요청 실패: ${res.status} ${res.statusText}`); // (*)
   }
 
-  const { data, error } = await query;
-
-  if (error) {
-    throw new Error(`챌린지 목록 조회 실패: ${error.message}`);
-  }
-
-  return data;
-}
-
-/**
- * 챌린지 상세 조회
- * @param challengeId - 챌린지 ID
- * @returns 챌린지 상세 정보
- */
-export async function fetchChallengeDetail(challengeId: string) {
-  const supabase = createClient();
-
-  const { data, error } = await supabase
-    .from('challenges')
-    .select(`
-      *,
-      creator:users!created_by_id(username, avatar_url),
-      participants:challenge_participants(count)
-    `)
-    .eq('id', challengeId)
-    .single();
-
-  if (error) {
-    throw new Error(`챌린지 상세 조회 실패: ${error.message}`);
-  }
-
-  return data;
-}
-```
-
-#### 🔌 페이지에서 사용
-
-```tsx
-// app/challenge/page.tsx
-
-import { fetchChallengeList } from '@/lib/api/challenges';
-
-export default async function ChallengePage() {
-  const challenges = await fetchChallengeList();
-
-  return (
-    <div>
-      {challenges.map((challenge) => (
-        <ChallengeCard key={challenge.id} challenge={challenge} />
-      ))}
-    </div>
-  );
+  return await res.json();
 }
 ```
 
