@@ -1,4 +1,4 @@
-# Fantastic :four: 
+# Fantastic 4️⃣
 
 ## 😎 팀 소개
 
