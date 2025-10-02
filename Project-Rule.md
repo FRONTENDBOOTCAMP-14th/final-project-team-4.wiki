@@ -274,7 +274,7 @@ button.addEventListener('click', function() {
 
 ### 4.1 API 연동
 
-#### 📂 API 파일 구조
+#### 📂 API 파일 구조 예시
 
 `lib/api/` 폴더에 API 연동 파일을 모아 관리.
 
@@ -369,14 +369,9 @@ export default async function ChallengePage() {
 
 ---
 
-## 🔗 유용한 링크
+## 🔗 참고 링크
 
 - [Next.js 공식 문서](https://nextjs.org/docs)
 - [Supabase 공식 문서](https://supabase.com/docs)
 - [TypeScript 공식 문서](https://www.typescriptlang.org/docs)
 - [Vercel 배포 가이드](https://vercel.com/docs)
-
----
-
-> **💡 Tip**: 이 컨벤션은 팀의 합의에 따라 언제든 수정될 수 있습니다.  
-> 개선 사항이 있다면 이슈를 생성하거나 팀원과 논의해주세요!
