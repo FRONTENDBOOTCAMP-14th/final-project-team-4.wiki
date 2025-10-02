@@ -10,9 +10,8 @@
    - [네이밍 규칙](#22-네이밍-규칙)
 3. [TypeScript/JavaScript 컨벤션](#3-typescriptjavascript-컨벤션)
    - [변수/함수 선언](#31-변수함수-선언)
-4. [파일/폴더 구조](#4-파일폴더-구조)
-   - [디렉터리 규칙](#41-디렉터리-규칙)
-   - [API 연동](#42-api-연동)
+4. [API 파일](#4-api-파일)
+   - [API 연동](#41-api-연동)
 
 ---
 
@@ -282,10 +281,10 @@ button.addEventListener('click', function() {
 ```bash
 lib/
 └── api/
-├── challenges.ts // 챌린지 관련 API
-├── users.ts // 사용자 관련 API
-├── posts.ts // 포스트 관련 API
-└── auth.ts // 인증 관련 API
+    ├── challenges.ts    # 챌린지 관련 API
+    ├── users.ts         # 사용자 관련 API
+    ├── posts.ts         # 포스트 관련 API
+    └── auth.ts          # 인증 관련 API
 ```
 
 #### 📝 API 파일 예시
@@ -370,7 +369,7 @@ export default async function ChallengePage() {
 
 ---
 
-### 🔗 유용한 링크
+## 🔗 유용한 링크
 
 - [Next.js 공식 문서](https://nextjs.org/docs)
 - [Supabase 공식 문서](https://supabase.com/docs)
@@ -378,3 +377,6 @@ export default async function ChallengePage() {
 - [Vercel 배포 가이드](https://vercel.com/docs)
 
 ---
+
+> **💡 Tip**: 이 컨벤션은 팀의 합의에 따라 언제든 수정될 수 있습니다.  
+> 개선 사항이 있다면 이슈를 생성하거나 팀원과 논의해주세요!
