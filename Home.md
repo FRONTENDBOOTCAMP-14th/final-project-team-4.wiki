@@ -1,6 +1,6 @@
 # Fantastic :four: 
 
-## :sunglasses: 팀 소개
+## 😎 팀 소개
 
 - **팀명**: Fantastic 4
 - **프로젝트 이름**: Minimo
