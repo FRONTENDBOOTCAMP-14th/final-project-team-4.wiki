@@ -14,7 +14,7 @@
 |:--------:|:--------:|:--------:|:--------:|
 | 박민성 | 차지현 | 이지수 | 정우진 |
 | [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/PMS990126) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/chajiiiii) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/chacokyo) | [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github)](https://github.com/wjinss) |
-| Project Leader  | Project Manager | Team Member | Team Member |
+| PL/FE  | PM/FE | Designer/FE | Designer/FE |
 | - 메인 페이지<br>- 챌린지 리스트 페이지<br>- 찜한 목록<br> | - 로그인 / 회원가입 페이지<br>- 마이페이지, 다른 유저 페이지<br>- 소셜 로그인(카카오톡) | - 네비게이션 바, 푸터<br>- 챌린지 생성 페이지<br>- 소셜 로그인(구글)<br>- UI 디자인 | - 챌린지 상세 페이지<br>- 소셜 로그인(애플)<br>- UI 디자인 |
 
 ---
